@@ -123,7 +123,7 @@ header nav li a{
 .products .product-card .product-content{
     padding: 15px;
 }
-.products .product-card .product-conten .product-title{
+.products .product-card .product-content .product-title{
     font-size: 15px;
     color: gray;
     display: flex;
