@@ -51,21 +51,24 @@ header nav .basket{
     border: none;
     position: relative;
 }
-header nav .basket .basket-count{
-    background-color: blue;
-    width: 20px;
-    height: 20px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: absolute;
-    top: -10px;
-    right: -10px;
+
+ header nav .basket .basket-count{
+ background-color: blue;
+   width: 20px;
+   height: 20px;
+   border-radius: 50%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   position: absolute;
+   top: -10px;
+   right: -10px;
 }
+
 header nav .basket i{
     font-size: 24px;
 }
+
 header nav li a{
     color: white;
 }
